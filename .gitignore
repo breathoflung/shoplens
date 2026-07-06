@@ -1,0 +1,42 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# Python
+.venv/
+.uv-cache/
+.pre-commit-cache/
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+
+# Frontend
+/node_modules
+.pnpm-store/
+
+# Runtime artifacts
+logs/
+evaluation/reports/
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Local TEI embedding model files (large)
+docker/embedding/
