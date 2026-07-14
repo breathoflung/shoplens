@@ -6,7 +6,7 @@
 
 标准SQL仅用于standard类型——ambiguous和impossible没有唯一正确答案
 """
-EVAL_DATASET = [
+NL2SQL_TEST_SUITE = [
     # ═══ 10条标准查 (standard) ═══
     {
         "id": "S01",

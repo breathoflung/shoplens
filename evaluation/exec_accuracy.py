@@ -30,7 +30,7 @@ from app.repositories.mysql.meta.meta_mysql_repository import MetaMySQLRepositor
 from app.repositories.qdrant.column_qdrant_repository import ColumnQdrantRepository
 from app.repositories.qdrant.metric_qdrant_repository import MetricQdrantRepository
 
-from evaluation.dataset import EVAL_DATASET
+from evaluation.test_suite import NL2SQL_TEST_SUITE
 
 
 def compare_results(result_a, result_b) -> bool:
@@ -77,7 +77,7 @@ async def run_eval():
         stats = {"correct": 0, "syntax_error": 0, "logic_error": 0, "semantic_error": 0,
                  "rejected": 0, "total_standard": 0, "total_ambiguous": 0, "total_impossible": 0}
 
-        for item in EVAL_DATASET:
+        for item in NL2SQL_TEST_SUITE:
             qid = item["id"]
             qtype = item["type"]
             print(f"\n[{qid}] {item['question'][:50]}")

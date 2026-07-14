@@ -24,7 +24,7 @@ from app.repositories.mysql.meta.meta_mysql_repository import MetaMySQLRepositor
 from app.repositories.qdrant.column_qdrant_repository import ColumnQdrantRepository
 from app.repositories.qdrant.metric_qdrant_repository import MetricQdrantRepository
 
-from evaluation.dataset import EVAL_DATASET
+from evaluation.test_suite import NL2SQL_TEST_SUITE
 
 
 async def run_single(state: DataAgentState, context: DataAgentContext) -> dict:
@@ -87,7 +87,7 @@ async def run_evaluation():
         standard_correct = 0
         standard_total = 0
 
-        for item in EVAL_DATASET:
+        for item in NL2SQL_TEST_SUITE:
             print(f"\n{'='*60}")
             print(f"[{item['id']}] {item['question']}")
             print(f"  类型: {item['type']} | 难度: {item.get('difficulty','-')}")
